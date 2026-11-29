@@ -92,6 +92,7 @@
       "listen_video_base_url": "https://jmina-content.ndcstorage.io.vn/apps/learnspeakjapanese/video/",
       "content_base_url": "https://jmina-content.ndcstorage.io.vn/",
       "article_base_url": "https://jmina-content.ndcstorage.io.vn/apps/learnspeakjapanese/articles/",
+      "exam_base_url": "https://jmina-content.ndcstorage.io.vn/apps/learnspeakjapanese/exams/",
 	  "ai_proxy_url": "https://jmina-ai-proxy.ndcstorage.io.vn/api/chat",
       "ai_grammar_chat_proxy_url": "https://jmina-ai-proxy.ndcstorage.io.vn/api/grammar-chat",
       "ai_tutor_chat_proxy_url": "https://jmina-ai-proxy.ndcstorage.io.vn/api/tutor-chat",
@@ -108,6 +109,16 @@
 		"theme_modern_enabled": 1,
 		"default_color_theme": "modern"
 	},
+  "features": {
+    "video": 1,
+    "review": 0,
+    "conjugation": 0,
+    "kanjiRecall": 0,
+    "sentenceDrill": 0,
+    "examPapers": 0,
+    "backup": 0,
+    "aiWriting": 0
+  },
   "mazii_url": "http://mazii.net/api/",
   "ir": false
 }
