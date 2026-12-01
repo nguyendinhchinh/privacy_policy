@@ -56,5 +56,9 @@
       "request_file": "http://dws2.voicetext.jp/ASLCLCLVVS/JMEJSYGDCHMSMHSRKPJL/"
   },
   "mazii_url": "http://mazii.net/api/",
-  "ir": false
+  "ir": false,
+  "api_config": {
+    "content_base_url": "https://jdict-content.ndcstorage.io.vn",
+    "content_base_url_2": "https://ndc.id.vn"
+  }
 }
