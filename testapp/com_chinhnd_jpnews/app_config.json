@@ -60,5 +60,8 @@
   "api_config": {
     "content_base_url": "https://jdict-content.ndcstorage.io.vn",
     "content_base_url_2": "https://ndc.id.vn"
+  },
+  "ui_config": {
+    "default_theme_color": "purple"
   }
 }

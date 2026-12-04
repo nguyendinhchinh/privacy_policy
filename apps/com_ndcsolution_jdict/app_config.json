@@ -2,7 +2,7 @@
   "appInfo": {
 	"android": {
         "app_store_id": "com.ndcsolution.jdict",
-		"version_code": 79,
+		"version_code": 80,
 		"day_of_upgrade_app": 1,
 		"message_upgrade_app": "A new version of the Android app is available. Please update to the latest version for the best experience.<br>- New Grammar reference: JLPT N5 to N1 points with explanations, examples and a note<br>- Grammar texts update on their own, without an app update<br>- AI answers show furigana and keep Japanese in the right script<br>- The first-time dictionary download is about 65% smaller, so setup is faster<br>- Stability improvements on some devices<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
 	},
@@ -12,7 +12,7 @@
 		"day_of_upgrade_app": 1,
 		"message_upgrade_app": "A new version of the iOS app is available. Please update to the latest version for the best experience.<br>- Added writing kanji feature<br>- Added Hiragana & Katakana alphabet memory practice<br>- Added Japanese Podcast listening feature<br>- Improve the performance for the app"
 	},
-	"version_code": 79,
+	"version_code": 80,
 	"version_key": "bb4aba0633e187d42afb56ac43d605af",
 	"day_of_upgrade_app": 1,
 	"message_upgrade_app": "A new version of the Android app is available. Please update to the latest version for the best experience.<br>- New Grammar reference: JLPT N5 to N1 points with explanations, examples and a note<br>- Grammar texts update on their own, without an app update<br>- AI answers show furigana and keep Japanese in the right script<br>- The first-time dictionary download is about 65% smaller, so setup is faster<br>- Stability improvements on some devices<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
@@ -109,16 +109,16 @@
   },
   "features": {
     "review": 0,
-    "writing_recall": 0,
+    "writing_recall": 0, 
     "sentence_questions": 0,
     "conjugation_drill": 0,
-    "mock_exam": 0,
-    "exam_papers": 0,
+    "mock_exam": 1,
+    "exam_papers": 1,
     "backup": 0,
     "writing_correction": 0,
     "graded_reading": 0,
     "word_graph": 0,
-    "kana_practice": 0,
+    "kana_practice": 1,
     "gemini_key": 0,
     "deepseek_key": 0
   },
