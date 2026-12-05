@@ -1,0 +1,53 @@
+{
+  "appInfo": {
+    "android": {
+      "app_store_id": "com.ndcsolution.koreanenglish",
+      "version_code": 25,
+      "day_of_upgrade_app": 1,
+      "message_upgrade_app": "A new version of KoreanEnglish is available. Please update to the latest version for the best experience.<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
+    },
+    "ios": {
+      "app_store_id": "00000000-00",
+      "version_code": 1,
+      "day_of_upgrade_app": 1,
+      "message_upgrade_app": "A new version of KoreanEnglish is available. Please update to the latest version for the best experience."
+    },
+    "version_code": 25,
+    "day_of_upgrade_app": 1,
+    "message_upgrade_app": "A new version of KoreanEnglish is available. Please update to the latest version for the best experience.<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
+  },
+  "adsProb": {
+    "banner": 1,
+    "interstitial": 1,
+    "native": 1,
+    "adpress": 36000,
+    "freqShowAdsRewardAfterShowInter": 5,
+    "intervalAdsShowRewardInter": 8,
+    "intervalAdsInter": 90000,
+    "intervalRefreshConfig": 900000,
+    "showAdsOnHomePage": 1,
+    "showAdsWhenResume": 1,
+    "exchangeCoinsToFreeDay": 10,
+    "intervalCallConsent": 5,
+    "testDeviceIds": "D03C36835808C45E6687600434A8BB1B,6E6C9541F4A418CEE9DAF9E726211D01"
+  },
+  "ga": {
+    "android": "UA-00000000-00",
+    "ios": "UA-00000000-00",
+    "wp": "UA-00000000-0"
+  },
+  "adsid": {
+    "android": {
+      "banner": "ca-app-pub-8199158653561127/5258397470",
+      "interstitial": "ca-app-pub-8199158653561127/7118274051",
+      "reward_ads": "ca-app-pub-8199158653561127/1329310062",
+      "reward_interstitial": "ca-app-pub-8199158653561127/1329310062",
+      "reward_interstitial_donate": "ca-app-pub-8199158653561127/1329310062",
+      "open_app_interstitial": "ca-app-pub-8199158653561127/8453166436",
+      "native_small": "ca-app-pub-8199158653561127/7221154633",
+      "native_medium": "ca-app-pub-8199158653561127/7221154633",
+      "native_large": "ca-app-pub-8199158653561127/7221154633"
+    }
+  },
+  "features": {}
+}
