@@ -120,7 +120,9 @@
     "word_graph": 0,
     "kana_practice": 1,
     "gemini_key": 0,
-    "deepseek_key": 0
+    "deepseek_key": 0,
+    "exam_practice": 0,
+    "exam_certificate": 0
   },
   "mazii_url": "http://mazii.net/api/",
   "ir": false
