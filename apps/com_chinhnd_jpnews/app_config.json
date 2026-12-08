@@ -32,6 +32,7 @@
       "ios": {
         "banner": "ca-app-pub-8199158653561127/2038652476",
         "interstitial": "ca-app-pub-8199158653561127/5786325793",
+		"reward_interstitial": "ca-app-pub-8199158653561127/1033162133",
         "native_small": "ca-app-pub-8199158653561127/7221154633",
         "native_medium": "ca-app-pub-8199158653561127/7221154633",
         "native_large": "ca-app-pub-8199158653561127/7221154633",
@@ -40,11 +41,12 @@
         "search_instant": "143625519511586_188583231682481"
       },
       "android": {
-        "banner": "ca-app-pub-8199158653561127/2038652476",
-        "interstitial": "ca-app-pub-8199158653561127/5786325793",
-        "native_small": "ca-app-pub-8199158653561127/7221154633",
-        "native_medium": "ca-app-pub-8199158653561127/7221154633",
-        "native_large": "ca-app-pub-8199158653561127/7221154633"
+        "banner": "ca-app-pub-8199158653561127/8338834222",
+        "interstitial": "ca-app-pub-8199158653561127/1745505718",
+		"reward_interstitial": "ca-app-pub-8199158653561127/1033162133",
+        "native_small": "ca-app-pub-8199158653561127/2921861208",
+        "native_medium": "ca-app-pub-8199158653561127/2921861208",
+        "native_large": "ca-app-pub-8199158653561127/2921861208"
       },
       "wp8": {
         "banner": "ca-app-pub-8199158653561127/2038652476",
