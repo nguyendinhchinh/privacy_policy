@@ -41,15 +41,15 @@
   },
   "adsid": {
       "ios": {
-        "banner": "ca-app-pub-8736491681464477/4292620223",
-        "interstitial": "ca-app-pub-8736491681464477/2213251798",
-		"reward_ads": "ca-app-pub-8199158653561127/2396826878",
-        "reward_interstitial": "ca-app-pub-8199158653561127/7154566635",
-		"reward_interstitial_donate": "ca-app-pub-8199158653561127/4807798412",
+        "banner": "ca-app-pub-8199158653561127/3795005156",
+        "interstitial": "ca-app-pub-8199158653561127/5932862145",
+        "reward_ads": "ca-app-pub-8199158653561127/3226148611",
+        "reward_interstitial": "ca-app-pub-8199158653561127/3111257682",
+		"reward_interstitial_donate": "ca-app-pub-8199158653561127/3226148611",
         "open_app_interstitial": "ca-app-pub-8199158653561127/8453166436",
-        "native_small": "ca-app-pub-8199158653561127/4709131039",
-        "native_medium": "ca-app-pub-8199158653561127/4709131039",
-        "native_large": "ca-app-pub-8199158653561127/4709131039",
+        "native_small": "ca-app-pub-8199158653561127/4124297318",
+        "native_medium": "ca-app-pub-8199158653561127/4124297318",
+        "native_large": "ca-app-pub-8199158653561127/4124297318",
         "news_end": "143625519511586_188378631702941",
         "search": "143625519511586_188379108369560",
         "search_instant": "143625519511586_188583231682481"
@@ -122,7 +122,8 @@
     "gemini_key": 1,
     "deepseek_key": 1,
     "exam_practice": 1,
-    "exam_certificate": 1
+    "exam_certificate": 1,
+	"home_first_run": 1
   },
   "mazii_url": "http://mazii.net/api/",
   "ir": false
