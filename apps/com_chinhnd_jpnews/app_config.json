@@ -21,7 +21,14 @@
     "interstitial": 0.5,
     "native": 1,
     "adpress": 300000,
-    "intervalAdsInter": 300000
+    "intervalAdsInter": 300000,
+    "freqShowAdsRewardAfterShowInter": 50,
+    "allowShowRewardAds": 1,
+    "showAdsWhenResume": 1,
+    "showAdsAtStartup": 1,
+    "showAdsOnHomePage": 1,
+    "interstitialLaunchGraceMinutes": 1,
+    "testDeviceIds": "D03C36835808C45E6687600434A8BB1B,6E6C9541F4A418CEE9DAF9E726211D01"
   },
   "ga": {
     "android": "UA-00000000-00",
@@ -32,6 +39,7 @@
       "ios": {
         "banner": "ca-app-pub-8199158653561127/2038652476",
         "interstitial": "ca-app-pub-8199158653561127/5786325793",
+		"reward_ads": "ca-app-pub-8199158653561127/1746277530",
 		"reward_interstitial": "ca-app-pub-8199158653561127/1033162133",
         "native_small": "ca-app-pub-8199158653561127/7221154633",
         "native_medium": "ca-app-pub-8199158653561127/7221154633",
@@ -43,6 +51,7 @@
       "android": {
         "banner": "ca-app-pub-8199158653561127/8338834222",
         "interstitial": "ca-app-pub-8199158653561127/1745505718",
+		"reward_ads": "ca-app-pub-8199158653561127/1746277530",
 		"reward_interstitial": "ca-app-pub-8199158653561127/1033162133",
         "native_small": "ca-app-pub-8199158653561127/2921861208",
         "native_medium": "ca-app-pub-8199158653561127/2921861208",
@@ -61,7 +70,8 @@
   "ir": false,
   "api_config": {
     "content_base_url": "https://jdict-content.ndcstorage.io.vn",
-    "content_base_url_2": "https://ndc.id.vn"
+    "content_base_url_2": "https://ndc.id.vn",
+    "app_promo_url": "apps/jpnews/promo/apps.json"
   },
   "ui_config": {
     "default_theme_color": "purple"
