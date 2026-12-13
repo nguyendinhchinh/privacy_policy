@@ -2,19 +2,19 @@
   "appInfo": {
 	"android": {
         "app_store_id": "com.chinhnd.jpnews",
-		"version_code": 29,
+		"version_code": 30,
 		"day_of_upgrade_app": 1,
-		"message_upgrade_app": "A new version of the Android app is available. Please update to the latest version for the best experience.<br>- New Grammar reference: JLPT N5 to N1 points with explanations, examples and a note<br>- Grammar texts update on their own, without an app update<br>- AI answers show furigana and keep Japanese in the right script<br>- The first-time dictionary download is about 65% smaller, so setup is faster<br>- Stability improvements on some devices<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
+		"message_upgrade_app": "A new version of the Android app is available. Please update to the latest version for the best experience.<br>- Japanese News is rebuilt with a new purple design and night mode<br>- Main and international news from NHK, with furigana for every article (NHK Easy news is no longer available)<br>- A new dictionary with kanji stroke order, examples and grammar<br>- JLPT mock tests from N5 to N1 with explanations<br>- Your favorites, saved words and settings are kept<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
 	},
 	"ios": {
 		"app_store_id": "00000000-00",
 		"version_code": 29,
 		"day_of_upgrade_app": 1,
-		"message_upgrade_app": "A new version of the iOS app is available. Please update to the latest version for the best experience.<br>- Added writing kanji feature<br>- Added Hiragana & Katakana alphabet memory practice<br>- Added Japanese Podcast listening feature<br>- Improve the performance for the app"
+		"message_upgrade_app": "A new version of the iOS app is available. Please update to the latest version for the best experience.<br>- Japanese News is rebuilt with a new purple design and night mode<br>- Main and international news from NHK, with furigana for every article (NHK Easy news is no longer available)<br>- A new dictionary with kanji stroke order, examples and grammar<br>- JLPT mock tests from N5 to N1 with explanations<br>- Your favorites, saved words and settings are kept<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
 	},
-	"version_code": 29,
+	"version_code": 30,
 	"day_of_upgrade_app": 1,
-	"message_upgrade_app": "A new version of the app is available. Please update to the latest version for the best experience.<br>- Added writing kanji feature<br>- Added Hiragana & Katakana alphabet memory practice<br>- Added Japanese Podcast listening feature<br>- Improve the performance for the app"
+	"message_upgrade_app": "A new version of the app is available. Please update to the latest version for the best experience.<br>- Japanese News is rebuilt with a new purple design and night mode<br>- Main and international news from NHK, with furigana for every article (NHK Easy news is no longer available)<br>- A new dictionary with kanji stroke order, examples and grammar<br>- JLPT mock tests from N5 to N1 with explanations<br>- Your favorites, saved words and settings are kept<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
   },
   "adsProb": {
     "banner": 1,
@@ -71,7 +71,7 @@
   "api_config": {
     "content_base_url": "https://jdict-content.ndcstorage.io.vn",
     "content_base_url_2": "https://ndc.id.vn",
-    "app_promo_url": "testapp/jpnews/promo/apps.json"
+    "app_promo_url": "testapp/jpnews/app_promo/apps.json"
   },
   "ui_config": {
     "default_theme_color": "purple"
