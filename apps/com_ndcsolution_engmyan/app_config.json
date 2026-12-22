@@ -4,7 +4,7 @@
         "app_store_id": "com.ndcsolution.engmyan",
 		"version_code": 29,
 		"day_of_upgrade_app": 1,
-		"message_upgrade_app": "A new version of the Android app is available. Please update to the latest version for the best experience.<br>- New Grammar reference: JLPT N5 to N1 points with explanations, examples and a note<br>- Grammar texts update on their own, without an app update<br>- AI answers show furigana and keep Japanese in the right script<br>- The first-time dictionary download is about 65% smaller, so setup is faster<br>- Stability improvements on some devices<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
+		"message_upgrade_app": "A new version of English - Myanmar Dictionary is available. Please update to the latest version for the best experience.<br>- New design for phones and tablets, with dark theme<br>- Example sentences, word levels, synonyms and antonyms<br>- Search in Myanmar, idioms and phrases<br>- Flashcards, quizzes and word lists<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
 	},
 	"ios": {
 		"app_store_id": "00000000-00",
@@ -49,8 +49,8 @@
         "search_instant": "143625519511586_188583231682481"
       },
       "android": {
-        "banner": "ca-app-pub-8199158653561127/3674438164",
-        "interstitial": "ca-app-pub-8199158653561127/8705550799",
+        "banner": "ca-app-pub-8199158653561127/7838341628",
+        "interstitial": "ca-app-pub-8199158653561127/8402298462",
         "reward_ads": "ca-app-pub-8199158653561127/2261912502",
         "reward_interstitial": "ca-app-pub-8199158653561127/2261912502",
 		"reward_interstitial_donate": "ca-app-pub-8199158653561127/2261912502",
