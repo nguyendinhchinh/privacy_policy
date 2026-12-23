@@ -7,7 +7,7 @@
 		"message_upgrade_app": "A new version of the Android app is available. Please update to the latest version for the best experience.<br>- New Grammar reference: JLPT N5 to N1 points with explanations, examples and a note<br>- Grammar texts update on their own, without an app update<br>- AI answers show furigana and keep Japanese in the right script<br>- The first-time dictionary download is about 65% smaller, so setup is faster<br>- Stability improvements on some devices<br> - <a href='https://ndc.id.vn'>Access the NDC website.</a>"
 	},
 	"ios": {
-		"app_store_id": "00000000-00",
+		"app_store_id": "6848184061",
 		"version_code": 73,
 		"day_of_upgrade_app": 1,
 		"message_upgrade_app": "A new version of the iOS app is available. Please update to the latest version for the best experience.<br>- Added writing kanji feature<br>- Added Hiragana & Katakana alphabet memory practice<br>- Added Japanese Podcast listening feature<br>- Improve the performance for the app"
@@ -105,7 +105,13 @@
     "theme_default_nav_style": "bottom_bar",
     "theme_red_nav_style": "bottom_bar",
     "theme_red_original_nav_style": "side_menu",
-    "theme_crimson_nav_style": "bottom_bar"
+    "theme_crimson_nav_style": "bottom_bar",
+    "ios": {
+      "theme_default_enabled": 1,
+      "theme_red_enabled": 1,
+      "theme_red_original_enabled": 1,
+      "theme_crimson_enabled": 1
+    }
   },
   "features": {
     "review": 0,
